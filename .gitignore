@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data: downloaded or derived, reproducible via scripts (keep large files out of git)
+data/
+*.grib
+*.grib2
+*.nc
+*.zarr/
+*.parquet
+*.csv.gz
+
+# Model artifacts & outputs
+models/
+outputs/
+*.ckpt
+*.pt
+*.onnx
+
+# Notebooks / editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets (API keys, e.g. CDS / AEMET)
+.env
+.cdsapirc
