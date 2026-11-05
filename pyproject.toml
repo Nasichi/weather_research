@@ -1,7 +1,7 @@
 [project]
 name = "weather-research"
 version = "0.1.0"
-description = "Add your description here"
+description = "Weather research and AI-based local forecasting on modest hardware"
 readme = "README.md"
 authors = [
     { name = "tp", email = "asdfqwerasdfasdfqwer@gmail.com" }
@@ -16,9 +16,6 @@ dependencies = [
     "requests>=2.34.2",
     "scikit-learn>=1.9.1",
 ]
-
-[project.scripts]
-weather-research = "weather_research:main"
 
 [build-system]
 requires = ["uv_build>=0.12.19,<0.13.0"]
